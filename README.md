@@ -41,6 +41,13 @@ Creates items for all regions in the project (keeping their names and colors), a
 
 Another version of that same script allows creating all items on the same track if needed.
 
+To back up only selected regions, select the regions in REAPER and run one of these actions:
+
+- `ReaShroom_SelectedRegionsToItems.lua` groups items by region name.
+- `ReaShroom_SelectedRegionsToItems_SingleTrack.lua` puts the items on one `REGIONS` track.
+
+These actions require REAPER's `GetRegionOrMarker` and `GetRegionOrMarkerInfo_Value` APIs. If selection is unavailable or no regions are selected, the project is left unchanged. The original actions still convert all regions.
+
 ## 5. Items to Regions (lua)
 
 Creates regions for all selected items (keeping their names, colors and potential region render matrix data), typically to restore previously saved regions using the previous script.
