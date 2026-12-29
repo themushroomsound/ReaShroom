@@ -66,4 +66,8 @@ Randomizes the playback rate of the active take on each selected item around tha
 2. Execute this script
 3. When prompted, enter the minimum and maximum cents to use for the randomization range
 
+## Contributors
+
+- [willren5](https://github.com/willren5) — selected-region actions for Regions to Items ([PR #2](https://github.com/themushroomsound/ReaShroom/pull/2))
+
 Enjoy!
